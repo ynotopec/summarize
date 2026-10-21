@@ -4,3 +4,11 @@
 2app.py
 app.py-KO-*
 app.py-OK-*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
